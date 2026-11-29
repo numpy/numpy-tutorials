@@ -1,0 +1,15 @@
+/* Opt in with `:class: scrollable-table`: widen columns and scroll horizontally. */
+.scrollable-table table {
+  min-width: 56rem;
+}
+
+.scrollable-table th:last-child,
+.scrollable-table td:last-child {
+  min-width: 22rem;
+}
+
+/* Keep short inline snippets such as `a[1, :]` on one line. */
+.scrollable-table td > code,
+.scrollable-table td > p > code {
+  white-space: nowrap;
+}

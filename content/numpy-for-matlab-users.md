@@ -85,6 +85,7 @@ arguments are two-dimensional entities.
 
 ````{list-table}
 :header-rows: 1
+:class: scrollable-table
 
 * - MATLAB
   - NumPy
@@ -194,6 +195,7 @@ arguments are two-dimensional entities.
 
 ````{list-table}
 :header-rows: 1
+:class: scrollable-table
 
 * - MATLAB
   - NumPy
