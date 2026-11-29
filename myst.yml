@@ -36,3 +36,4 @@ site:
   options:
     favicon: _static/favicon.png
     logo: _static/numpylogo.svg
+    style: _static/custom.css
