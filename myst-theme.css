@@ -1,1 +1,7 @@
-/* No Custom Stylesheet Provided */
+/* User Provided Stylesheet */
+
+/* Side-by-side comparison tables (:class: equal-width-table): opt in to equal-width columns. */
+.equal-width-table table {
+  table-layout: fixed;
+  width: 100%;
+}
