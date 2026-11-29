@@ -1,19 +1,21 @@
-name: Run CircleCI artifacts redirector for rendered HTML
+name: CircleCI artifact redirector
 on: [status]
 
 permissions: read-all
 
 jobs:
-   circleci_artifacts_redirector_job:
-     runs-on: ubuntu-latest
-     name: Run CircleCI artifacts redirector
-     steps:
-       - name: GitHub Action step
+  circleci_artifacts_redirector_job:
+    runs-on: ubuntu-latest
+    name: Run CircleCI artifacts redirector
+    permissions:
+      statuses: write
+    steps:
+      - name: GitHub Action step
         uses: scientific-python/circleci-artifacts-redirector-action@d35a82a1e5de3864f4cf9649eb7cedcedcfe8e09 # v1.3.2
-         with:
-           repo-token: ${{ secrets.GITHUB_TOKEN }}
-           api-token: ${{ secrets.CIRCLE_TOKEN }}
-           artifact-path: 0/_build/html/index.html
-           circleci-jobs: build-docs
-           domain: circle.scientific-python.dev
-           job-title: "--> Rendering Preview <--"
+        with:
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
+          api-token: ${{ secrets.CIRCLE_TOKEN }}
+          artifact-path: 0/_build/html/index.html
+          circleci-jobs: build-docs
+          domain: circle.scientific-python.dev
+          job-title: "--> Rendering Preview <--"
