@@ -5,6 +5,11 @@ project:
   # keywords: []
   authors: Numpy Community
   github: https://github.com/numpy/numpy-tutorials
+  # Adds launch (rocket) and live-code (power) buttons to each tutorial
+  jupyter:
+    binder:
+      repo: numpy/numpy-tutorials
+      ref: main
   toc:
     - file: content/index.md
 
