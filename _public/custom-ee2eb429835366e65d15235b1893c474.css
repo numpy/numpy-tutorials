@@ -3,3 +3,8 @@
   table-layout: fixed;
   width: 100%;
 }
+
+/* Show the launch (rocket) button only on pages with executable cells. */
+main:not(:has(.myst-jp-nb-toolbar)) .myst-fm-launch-button {
+  display: none;
+}
