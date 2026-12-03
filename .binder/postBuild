@@ -1,0 +1,5 @@
+#!/bin/bash
+# Binder: open the .md tutorials as notebooks, not text files.
+set -euo pipefail
+
+jupytext-config set-default-viewer markdown myst

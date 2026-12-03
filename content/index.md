@@ -12,12 +12,19 @@ teaching classes with. If you're interested in adding your own content, check
 the [Contributing](contributing.md) section.
 
 To open a live version of the content, click the **launch Binder** button above.
-To open each of the `.md` files, right click and select "Open with -> Notebook".
-You can also launch individual tutorials on Binder by clicking on the rocket
-icon that appears in the upper-right corner of each tutorial. To download a
-local copy of the `.ipynb` files, you can either
-[clone this repository](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository)
-or use the download icon in the upper-right corner of each tutorial.
+The `.md` files open as notebooks. If one opens as plain text instead, right
+click it and select "Open with -> Notebook".
+
+Each tutorial also has its own buttons in the upper-right corner of the page:
+
+- the rocket icon opens that tutorial on Binder, or on a JupyterHub of your
+  choice,
+- the power icon starts a Binder-backed kernel so that you can edit and run the
+  code cells without leaving the page,
+- the download icon saves a local copy of the tutorial.
+
+You can also get all the tutorials at once by
+[cloning this repository](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository).
 
 ## Useful links and resources
 
