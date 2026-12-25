@@ -479,13 +479,10 @@ not fit the `(179,)` shape. The
 function appends arrays together to create a new, larger array. Arrange
 the 1D vectors as columns using
 [`np.newaxis`](https://numpy.org/doc/stable/reference/constants.html)
-e.g.
+For example, compare the shape of `year` before and after adding the new axis:
 
-```python
->>> year.shape
-(179,)
->>> year[:,np.newaxis].shape
-(179,1)
+```{code-cell}
+year.shape, year[:, np.newaxis].shape
 ```
 
 ```{code-cell}
