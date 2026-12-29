@@ -69,7 +69,10 @@ Particulate Matter (PM 2.5 and PM 10), nitrogen dioxide (NO2), ammonia (NH3), su
 Let's print out the first few rows to have a glimpse of our dataset.
 
 ```{code-cell} ipython3
-! head air-quality-data.csv
+from itertools import islice
+
+with open("air-quality-data.csv", encoding="utf-8") as data_file:
+    print("".join(islice(data_file, 10)), end="")
 ```
 
 For the purpose of this tutorial, we are only concerned with standard pollutants required for calculating the AQI, viz., PM 2.5, PM 10, NO2, NH3, SO2, CO, and O3. So, we will only import these particular columns with [np.loadtxt](https://numpy.org/devdocs/reference/generated/numpy.loadtxt.html). We'll then [slice](https://numpy.org/devdocs/glossary.html#term-0) and create two sets: `pollutants_A` with PM 2.5, PM 10, NO2, NH3, and SO2, and `pollutants_B` with CO and O3. The

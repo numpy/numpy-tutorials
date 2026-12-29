@@ -189,7 +189,10 @@ np.savetxt("x_y-squared.csv", X=array_out, header="x, y", delimiter=",")
 Open the file, `x_y-squared.csv`, and you'll see the following:
 
 ```{code-cell}
-!head x_y-squared.csv
+from itertools import islice
+
+with open("x_y-squared.csv", encoding="utf-8") as data_file:
+    print("".join(islice(data_file, 10)), end="")
 ```
 
 ## Our arrays as a csv file
