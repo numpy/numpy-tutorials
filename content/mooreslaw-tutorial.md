@@ -144,7 +144,10 @@ Here, print out the first 10 rows of `transistor_data.csv`. The columns are
 |...|...|...|...|...|...|
 
 ```{code-cell}
-! head transistor_data.csv
+from itertools import islice
+
+with open("transistor_data.csv", encoding="utf-8") as data_file:
+    print("".join(islice(data_file, 10)), end="")
 ```
 
 You don't need the columns that specify __Processor__, __Designer__,
@@ -430,8 +433,10 @@ results = np.load("mooreslaw_regression.npz")
 print(results["regression_csts"][1])
 ```
 
+Use `results.files` to see the names of all the arrays in the archive.
+
 ```{code-cell}
-! ls
+print(results.files)
 ```
 
 The benefit of `np.savez` is you can save hundreds of arrays with
@@ -511,7 +516,8 @@ np.savetxt("mooreslaw_regression.csv", X=output, delimiter=",", header=head)
 ```
 
 ```{code-cell}
-! head mooreslaw_regression.csv
+with open("mooreslaw_regression.csv", encoding="utf-8") as data_file:
+    print("".join(islice(data_file, 10)), end="")
 ```
 
 ## Wrapping up
